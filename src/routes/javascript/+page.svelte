@@ -19,7 +19,7 @@
 
 <style>
 	.framework-card {
-		display: flex;
+		display: none;
 		align-items: center;
 		border: 1px solid #ddd;
 		border-radius: 12px;
